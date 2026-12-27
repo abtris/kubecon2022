@@ -12,6 +12,6 @@
     "dotenv": "^18.0.0",
     "markdown-table": "^3.0.0",
     "markdown-toc": "^1.2.0",
-    "youtube-playlist-summary": "^2.1.6"
+    "youtube-playlist-summary": "^3.0.0"
   }
 }
